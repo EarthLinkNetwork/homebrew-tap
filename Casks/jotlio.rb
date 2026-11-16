@@ -1,9 +1,9 @@
 # Template of Casks/jotlio.rb in the public tap (docs/adr/0016-auto-update.md 3). The release
-# workflow fills 0.3.5, 21e48c8227b01e213a9c79387656e52c87dff2c465ed83d68fae5b861abe7ae6 and EarthLinkNetwork/jotlio-releases (apps/mac/scripts/release/update-cask.sh) and
+# workflow fills 0.3.6, 12c460fbd84930f585bb5be100bbf41f2c820ce2fd83f309260eb97c99bfb3cc and EarthLinkNetwork/jotlio-releases (apps/mac/scripts/release/update-cask.sh) and
 # commits it to the tap before the release (and its appcast) is published.
 cask "jotlio" do
-  version "0.3.5"
-  sha256 "21e48c8227b01e213a9c79387656e52c87dff2c465ed83d68fae5b861abe7ae6"
+  version "0.3.6"
+  sha256 "12c460fbd84930f585bb5be100bbf41f2c820ce2fd83f309260eb97c99bfb3cc"
 
   url "https://github.com/EarthLinkNetwork/jotlio-releases/releases/download/jotlio-mac-v#{version}/Jotlio-#{version}.dmg"
   name "Jotlio"
